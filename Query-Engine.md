@@ -1,4 +1,4 @@
-{
+`{
 	"table":"temp_tbl",
 	"where":{
 		"guid": {"VALUE":"seleccontrols","OP":"EQ"},
@@ -15,4 +15,4 @@
 	"orderby": ["id", "desc"],
 	"limits": {"limit": 100,"offset": 0},
 	"limit":10
-}
+}`
