@@ -1,5 +1,4 @@
-``json
-
+```json
 {
 	"table":"temp_tbl",
 	"where":{
@@ -18,4 +17,4 @@
 	"limits": {"limit": 100,"offset": 0},
 	"limit":10
 }
-``
+```
